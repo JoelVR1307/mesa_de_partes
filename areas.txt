@@ -1,0 +1,6 @@
+1,Rentas
+2,Desarrollo Urbano
+3,Obras Públicas
+4,Secretaría General
+5,Fiscalización
+6,Participación Ciudadana

@@ -1,0 +1,35 @@
+EXP-0001,90000001,Ana Torres,ciudadano1@example.com,Solicitud de constancia tributaria,1
+EXP-0002,90000002,Luis Mendoza,ciudadano2@example.com,Consulta de licencia de construcción,2
+EXP-0003,90000003,María Rojas,ciudadano3@example.com,Solicitud de mantenimiento de vereda,3
+EXP-0004,90000004,Carlos Vega,ciudadano4@example.com,Solicitud de copia de resolución,4
+EXP-0005,90000005,Lucía Flores,ciudadano5@example.com,Reclamo por fiscalización,5
+EXP-0006,90000006,José Ramos,ciudadano6@example.com,Solicitud de apoyo vecinal,6
+EXP-0007,90000007,Rosa Castillo,ciudadano7@example.com,Solicitud de constancia tributaria,1
+EXP-0008,90000008,Pedro Salazar,ciudadano8@example.com,Consulta de licencia de construcción,2
+EXP-0009,90000009,Elena Vargas,ciudadano9@example.com,Solicitud de mantenimiento de vereda,3
+EXP-0010,90000010,Miguel Huamán,ciudadano10@example.com,Solicitud de copia de resolución,4
+EXP-0011,90000011,Patricia León,ciudadano11@example.com,Reclamo por fiscalización,5
+EXP-0012,90000012,Jorge Medina,ciudadano12@example.com,Solicitud de apoyo vecinal,6
+EXP-0013,90000013,Carmen Díaz,ciudadano13@example.com,Solicitud de constancia tributaria,1
+EXP-0014,90000014,Raúl Paredes,ciudadano14@example.com,Consulta de licencia de construcción,2
+EXP-0015,90000015,Sofía Quispe,ciudadano15@example.com,Solicitud de mantenimiento de vereda,3
+EXP-0016,90000016,Diego Navarro,ciudadano16@example.com,Solicitud de copia de resolución,4
+EXP-0017,90000017,Valeria Silva,ciudadano17@example.com,Reclamo por fiscalización,5
+EXP-0018,90000018,Andrés Castro,ciudadano18@example.com,Solicitud de apoyo vecinal,6
+EXP-0019,90000019,Teresa Romero,ciudadano19@example.com,Solicitud de constancia tributaria,1
+EXP-0020,90000020,Fernando Ruiz,ciudadano20@example.com,Consulta de licencia de construcción,2
+EXP-0021,90000021,Isabel Gutiérrez,ciudadano21@example.com,Solicitud de mantenimiento de vereda,3
+EXP-0022,90000022,Ricardo Chávez,ciudadano22@example.com,Solicitud de copia de resolución,4
+EXP-0023,90000023,Gabriela Peña,ciudadano23@example.com,Reclamo por fiscalización,5
+EXP-0024,90000024,Víctor Sánchez,ciudadano24@example.com,Solicitud de apoyo vecinal,6
+EXP-0025,90000025,Claudia Núñez,ciudadano25@example.com,Solicitud de constancia tributaria,1
+EXP-0026,90000026,Daniel Ortiz,ciudadano26@example.com,Consulta de licencia de construcción,2
+EXP-0027,90000027,Mónica Aguilar,ciudadano27@example.com,Solicitud de mantenimiento de vereda,3
+EXP-0028,90000028,Óscar Herrera,ciudadano28@example.com,Solicitud de copia de resolución,4
+EXP-0029,90000029,Paola Cabrera,ciudadano29@example.com,Reclamo por fiscalización,5
+EXP-0030,90000030,Sergio Campos,ciudadano30@example.com,Solicitud de apoyo vecinal,6
+EXP-0031,90000031,Natalia Espinoza,ciudadano31@example.com,Solicitud de constancia tributaria,1
+EXP-0032,90000032,Héctor Valdez,ciudadano32@example.com,Consulta de licencia de construcción,2
+EXP-0033,90000033,Adriana Soto,ciudadano33@example.com,Solicitud de mantenimiento de vereda,3
+EXP-0034,90000034,Renato Ponce,ciudadano34@example.com,Solicitud de copia de resolución,4
+EXP-0035,90000035,Verónica Acosta,ciudadano35@example.com,Reclamo por fiscalización,5
