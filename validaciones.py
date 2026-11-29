@@ -1,3 +1,4 @@
+#revisa el dni como texto para conservar los ceros iniciales
 def validar_dni(dni):
     valido = True
     if len(dni) != 8:
@@ -15,16 +16,18 @@ def validar_nombre(nombre):
         valido = False
     else:
         for i in range(len(nombre)):
-            if "0" <= nombre[i] <= "9":
+            letra = nombre[i]
+            if letra >= "0" and letra <= "9":
                 valido = False
     return valido
 
 
 def validar_correo(correo):
     valido = True
-    arroba = -1          # -1 indica que no se encontró
+    #usa un índice negativo mientras no encuentre el simbolo
+    arroba = -1
     cantidad_arrobas = 0
-    punto = -1           # Último punto
+    punto = -1
     for i in range(len(correo)):
         c = correo[i]
         if c.isspace():
@@ -43,7 +46,10 @@ def validar_correo(correo):
 
 
 def validar_asunto(asunto):
-    return 5 <= len(asunto) <= 100
+    longitud = len(asunto)
+    if longitud < 5 or longitud > 100:
+        return False
+    return True
 
 
 def validar_area(id_area, areas):
